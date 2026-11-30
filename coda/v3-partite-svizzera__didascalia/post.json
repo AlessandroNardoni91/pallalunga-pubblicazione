@@ -1,0 +1,32 @@
+{
+  "id": "v3-partite-svizzera/didascalia.md",
+  "titolo": "Partite di Super League svizzera in carriera, otto giocatori della Serie A",
+  "didascalia": "La Svizzera è una palestra per la Serie A più di quanto si pensi 👀\n\nAbbiamo contato le partite nel campionato svizzero di chi oggi gioca in Serie A, solo stagioni finite, fino al 2025/26. Sotto ogni nome ci sono i gol.\n\nIn testa c'è Sierro del Parma, con centocinquantuno partite e ventidue gol. Dietro di lui Cömert del Torino a centoventicinque.\n\nKevin Carlos ne ha giocate settantaquattro e ha segnato ventotto gol, il più prolifico degli otto. Akanji, oggi all'Inter, in Svizzera ha giocato solo quarantadue partite prima di partire.\n\nChi di questi otto vi aspettavate di trovare qui? ⬇️\n\n#SerieA #SuperLeague #calcio #Parma #Torino #Cagliari #pallalungaepedalare",
+  "reel": {
+    "file": "reel.mp4",
+    "sha256": "045424d52b8a89bb220e45b832e90ab5d84533e5c9535af7d94ad42aedd47c59",
+    "peso_byte": 1066502,
+    "nel_profilo": true,
+    "copertina_ms": 5700
+  },
+  "caratteri": 667,
+  "hashtag": 7,
+  "avvisi": [],
+  "controlli_fatti": [
+    "regole di scrittura della didascalia",
+    "niente domande né verdetti dentro la grafica",
+    "numeri della grafica presenti nella scheda delle fonti",
+    "foto con fonte annotata e maglia della stagione in corso",
+    "immagine salvata aggiornata rispetto a contenuto e foto",
+    "scritte non sovrapposte, non tagliate, dentro i bordi",
+    "numeri della didascalia rintracciabili nelle fonti",
+    "scheda delle fonti più recente dell'ultima giornata"
+  ],
+  "impronta_approvata": "c1ba11763374765c",
+  "approvata_il": null,
+  "sha256_jpeg": "b6926b4b525834d748ee545d0f4443f102d75208c1c56679442279323f851e93",
+  "peso_jpeg_byte": 601672,
+  "esce_il": "2026-12-07T18:30+01:00",
+  "esce_il_utc": "2026-12-07T17:30+00:00",
+  "preparato_il": "2026-11-30T04:48:09"
+}
