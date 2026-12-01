@@ -1,0 +1,37 @@
+{
+  "id": "v3-numeri-bobcek/didascalia.md",
+  "titolo": "Bobcek in numeri, dopo la 13ª giornata",
+  "didascalia": "Fino a sabato Bobcek in campionato non aveva ancora segnato 👀\n\nPoi arriva il Parma: gol al 55', al 61' e al 79', una tripletta in 24 minuti. Finisce 3-0 e per lui la media dei tre voti in pagella è 8, il migliore della giornata insieme a Nico Paz.\n\nSono i suoi primi gol in campionato, in quattro partite con il voto. Il Frosinone è sesto con 23 punti e nella prossima giornata riceve l'Inter.\n\nContro l'Inter Bobcek segna ancora o resta a secco? ⬇️\n\n#SerieA #calcio #Frosinone #Bobcek #fantacalcio #Reels #pallalungaepedalare",
+  "reel": {
+    "file": "reel.mp4",
+    "sha256": "847d1c72105d118b87da511b080bdc1cc651cd7da95c050f4a4993cee2dc6eff",
+    "peso_byte": 894483,
+    "nel_profilo": true,
+    "copertina_ms": 5700
+  },
+  "caratteri": 526,
+  "hashtag": 7,
+  "avvisi": [
+    "grafica: la scritta «Una tripletta\nin 24 minuti (2 righe)» non ci sta e va a capo da sola: può spostare o disallineare il resto",
+    "grafica: la scritta «Prima di sabato\nnessun gol (2 righe)» non ci sta e va a capo da sola: può spostare o disallineare il resto",
+    "grafica: la scritta «Il Frosinone è sesto\ncon 23 punti (2 righe)» non ci sta e va a capo da sola: può spostare o disallineare il resto",
+    "grafica: la scritta «media dei tre voti in pagella contro il  (2 righe)» non ci sta e va a capo da sola: può spostare o disallineare il resto"
+  ],
+  "controlli_fatti": [
+    "regole di scrittura della didascalia",
+    "niente domande né verdetti dentro la grafica",
+    "numeri della grafica presenti nella scheda delle fonti",
+    "foto con fonte annotata e maglia della stagione in corso",
+    "immagine salvata aggiornata rispetto a contenuto e foto",
+    "scritte non sovrapposte, non tagliate, dentro i bordi",
+    "numeri della didascalia rintracciabili nelle fonti",
+    "scheda delle fonti più recente dell'ultima giornata"
+  ],
+  "impronta_approvata": "d01fe045235e7bec",
+  "approvata_il": null,
+  "sha256_jpeg": "98b80edfe7436063eca020780b3b2f2784d0b8ef901461cc15c9c7f6765d47bd",
+  "peso_jpeg_byte": 524698,
+  "esce_il": "2026-12-02T18:30+01:00",
+  "esce_il_utc": "2026-12-02T17:30+00:00",
+  "preparato_il": "2026-12-01T04:49:35"
+}
