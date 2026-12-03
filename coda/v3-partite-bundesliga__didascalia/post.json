@@ -1,0 +1,32 @@
+{
+  "id": "v3-partite-bundesliga/didascalia.md",
+  "titolo": "Partite di Bundesliga in carriera, otto giocatori della Serie A",
+  "didascalia": "La Bundesliga ha lasciato in Serie A più giocatori di quanto sembri 👀\n\nAbbiamo contato le partite nel campionato tedesco di chi oggi gioca da noi, solo stagioni finite, fino al 2025/26. Sotto ogni nome ci sono i gol.\n\nIn testa c'è Alaba, oggi all'Udinese, con duecentonovantotto partite e ventiquattro gol, quasi tutte con il Bayern. Dietro di lui Grillitsch a duecentosedici.\n\nIl Frosinone ne ha tre fra gli otto: Grillitsch, Akpoguma e Schmid. Ricardo Rodríguez del Torino, da terzino, in Germania ha segnato quindici gol.\n\nChi di questi otto vi aspettavate di trovare qui? ⬇️\n\n#SerieA #Bundesliga #calcio #Udinese #Frosinone #Torino #pallalungaepedalare",
+  "reel": {
+    "file": "reel.mp4",
+    "sha256": "9d3c76020f654bcbb03e825f111d8a9c3a503e97fae3f9577c3a1e8ce6f2bbd1",
+    "peso_byte": 1099935,
+    "nel_profilo": true,
+    "copertina_ms": 5700
+  },
+  "caratteri": 656,
+  "hashtag": 7,
+  "avvisi": [],
+  "controlli_fatti": [
+    "regole di scrittura della didascalia",
+    "niente domande né verdetti dentro la grafica",
+    "numeri della grafica presenti nella scheda delle fonti",
+    "foto con fonte annotata e maglia della stagione in corso",
+    "immagine salvata aggiornata rispetto a contenuto e foto",
+    "scritte non sovrapposte, non tagliate, dentro i bordi",
+    "numeri della didascalia rintracciabili nelle fonti",
+    "scheda delle fonti più recente dell'ultima giornata"
+  ],
+  "impronta_approvata": "0b5db3c3a03d1785",
+  "approvata_il": null,
+  "sha256_jpeg": "6beefa3ee62c9de48967e3f704240d44da5a7d2ce0c56dc6592e4139ed633f90",
+  "peso_jpeg_byte": 612281,
+  "esce_il": "2026-12-10T18:30+01:00",
+  "esce_il_utc": "2026-12-10T17:30+00:00",
+  "preparato_il": "2026-12-03T04:49:52"
+}
