@@ -1,0 +1,32 @@
+{
+  "id": "v3-chi-e-calhanoglu/didascalia.md",
+  "titolo": "Indovina chi: un giocatore della Serie A",
+  "didascalia": "Tre indizi, un giocatore della nostra Serie A. Mettete in pausa appena pensate di averlo capito 👀\n\nIl primo indizio arriva dalla Germania, da un campionato dove pochi lo andavano a vedere. Il secondo è una stagione recente, con tanti gol arrivati dal dischetto. Il terzo è un cambio di maglia di qualche estate fa che in città se lo ricordano ancora tutti.\n\nLa risposta arriva alla fine, ma niente trucchi: prima scrivete il nome qui sotto.\n\nA quale indizio l'avete capito, al primo, al secondo o solo al terzo? ⬇️\n\n#SerieA #calcio #IndovinaChi #quiz #Reels #pallalungaepedalare",
+  "reel": {
+    "file": "reel.mp4",
+    "sha256": "d30f53c17083e8e2f2560a297d0e2709750e16b03548297cd78e1edfdabf5349",
+    "peso_byte": 1153493,
+    "nel_profilo": true,
+    "copertina_ms": 500
+  },
+  "caratteri": 578,
+  "hashtag": 6,
+  "avvisi": [],
+  "controlli_fatti": [
+    "regole di scrittura della didascalia",
+    "niente domande né verdetti dentro la grafica",
+    "numeri della grafica presenti nella scheda delle fonti",
+    "foto con fonte annotata e maglia della stagione in corso",
+    "immagine salvata aggiornata rispetto a contenuto e foto",
+    "scritte non sovrapposte, non tagliate, dentro i bordi",
+    "numeri della didascalia rintracciabili nelle fonti",
+    "scheda delle fonti più recente dell'ultima giornata"
+  ],
+  "impronta_approvata": "503b37b465d34810",
+  "approvata_il": null,
+  "sha256_jpeg": "b836b64bcbcfc5bce3ae94319855e3c33359b751d8ac2748b4aea338c97eb9b4",
+  "peso_jpeg_byte": 234081,
+  "esce_il": "2026-12-13T18:30+01:00",
+  "esce_il_utc": "2026-12-13T17:30+00:00",
+  "preparato_il": "2026-12-04T04:45:37"
+}
