@@ -1,0 +1,38 @@
+{
+  "id": "v3-numeri-pellegrino/didascalia.md",
+  "titolo": "Pellegrino in numeri, dopo la 14ª giornata",
+  "didascalia": "Al Franchi il Cagliari era passato avanti, poi è arrivato Pellegrino 👀\n\nGol al 40' e al 44', una doppietta in quattro minuti che ribalta la partita. Finisce 3-1 e per lui la media dei tre voti in pagella è 8, il migliore della giornata insieme a Varela e Adorante.\n\nSono 6 gol in 14 partite di campionato: nessuno nella Fiorentina ne ha di più. La squadra sale a 12 punti.\n\nDomani alle 18:30 tocca alle gare in Bundesliga.\n\nPellegrino arriva a dieci gol entro la fine del girone d'andata? ⬇️\n\n#SerieA #calcio #Fiorentina #Pellegrino #fantacalcio #Reels #pallalungaepedalare",
+  "reel": {
+    "file": "reel.mp4",
+    "sha256": "4fc008467de358fd8d258389ebd1335abf777315b85849cbde088a8bae59dbd6",
+    "peso_byte": 855684,
+    "nel_profilo": true,
+    "copertina_ms": 5700
+  },
+  "caratteri": 573,
+  "hashtag": 7,
+  "avvisi": [
+    "grafica: la scritta «Una doppietta\nin 4 minuti (2 righe)» non ci sta e va a capo da sola: può spostare o disallineare il resto",
+    "grafica: la scritta «Nessuno nella Fiorentina\nne ha di più (2 righe)» non ci sta e va a capo da sola: può spostare o disallineare il resto",
+    "grafica: la scritta «La Fiorentina sale\na 12 punti (2 righe)» non ci sta e va a capo da sola: può spostare o disallineare il resto",
+    "grafica: la scritta «media dei tre voti in pagella contro il  (2 righe)» non ci sta e va a capo da sola: può spostare o disallineare il resto",
+    "numeri della didascalia che non trovo né nella scheda né in «Verificato su»: 18, 30"
+  ],
+  "controlli_fatti": [
+    "regole di scrittura della didascalia",
+    "niente domande né verdetti dentro la grafica",
+    "numeri della grafica presenti nella scheda delle fonti",
+    "foto con fonte annotata e maglia della stagione in corso",
+    "immagine salvata aggiornata rispetto a contenuto e foto",
+    "scritte non sovrapposte, non tagliate, dentro i bordi",
+    "numeri della didascalia rintracciabili nelle fonti",
+    "scheda delle fonti più recente dell'ultima giornata"
+  ],
+  "impronta_approvata": "a8961b12ddf91abf",
+  "approvata_il": null,
+  "sha256_jpeg": "60db8e52b3d4273c4e7cf3f53ad7c63fa0121fa6bf2558bcd32f7f6258abcafd",
+  "peso_jpeg_byte": 490273,
+  "esce_il": "2026-12-09T18:30+01:00",
+  "esce_il_utc": "2026-12-09T17:30+00:00",
+  "preparato_il": "2026-12-08T04:49:49"
+}
