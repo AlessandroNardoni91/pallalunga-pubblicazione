@@ -1,0 +1,54 @@
+{
+  "id": "v3-squadra-giornata-14/didascalia.md",
+  "titolo": "La quattordicesima giornata in cinque pagine",
+  "didascalia": "La quattordicesima giornata in cinque pagine, a partire dagli undici migliori 👀\n\nIl migliore è Pellegrino: doppietta al Cagliari in quattro minuti e 8 in tutte e tre le pagelle. Con lui Zerbin, 7,7 di media con un gol e un assist nel 4-4 fra Frosinone e Inter, la partita che regala anche il peggiore: Akanji, 4 in pagella.\n\nIl gol è quello di Geubbels al 10', che basta al Lecce per vincere a Napoli. La sorpresa è il Monza, che batte 2-0 il Como con Varela e Mangas. La delusione è la Roma: era seconda, perde 1-0 a Bologna e adesso ha Inter e Milan agganciate a 33.\n\nChi avreste messo voi come sorpresa della giornata? ⬇️\n\n#SerieA #calcio #SquadraDellaGiornata #Fiorentina #Frosinone #Monza #pallalungaepedalare",
+  "pagine": [
+    {
+      "file": "post.jpg",
+      "sha256": "c3ba9642f4900748b9aa56120299b0d5462a6acbfc8804dd1073a4d7ab190388"
+    },
+    {
+      "file": "post-2.jpg",
+      "sha256": "c0534abcd0c9555cff5f9890f1bd88dfd52c1126a5b39b68cd42fc2f526158e2"
+    },
+    {
+      "file": "post-3.jpg",
+      "sha256": "3d2e9c612e4c0628c3ab7bdd4a450cc74aa124e3e600f0fe70e3657c1ee3bdf5"
+    },
+    {
+      "file": "post-4.jpg",
+      "sha256": "b9dc6afec153064e74de6490c5f82c414aebe8262dc228ecc3ab4deefede666f"
+    },
+    {
+      "file": "post-5.jpg",
+      "sha256": "b939c11a08fb434e8fd287e4f5393a5b61a27c8879d0c7dc1f5b79efee8579d3"
+    }
+  ],
+  "caratteri": 714,
+  "hashtag": 7,
+  "avvisi": [
+    "pagina 1: grafica: la scritta «Squadra della quattordicesima (2 righe)» non ci sta e va a capo da sola: può spostare o disallineare il resto",
+    "pagina 2: grafica: la scritta «dell'Inter a Frosinone. (2 righe)» non ci sta e va a capo da sola: può spostare o disallineare il resto",
+    "pagina 4: grafica: la scritta «il Monza, che prima della giornata aveva (2 righe)» non ci sta e va a capo da sola: può spostare o disallineare il resto",
+    "pagina 4: grafica: la scritta «punti, batte il Como che ne aveva 29. Va (3 righe)» non ci sta e va a capo da sola: può spostare o disallineare il resto",
+    "pagina 4: foto gustavo-varela-sagoma.png ingrandita 1.6 volte: può risultare sgranata",
+    "pagina 5: grafica: la scritta «, perde 1-0 a Bologna e resta a 33 punti (2 righe)» non ci sta e va a capo da sola: può spostare o disallineare il resto"
+  ],
+  "controlli_fatti": [
+    "regole di scrittura della didascalia",
+    "niente domande né verdetti dentro la grafica",
+    "numeri della grafica presenti nella scheda delle fonti",
+    "foto con fonte annotata e maglia della stagione in corso",
+    "immagine salvata aggiornata rispetto a contenuto e foto",
+    "scritte non sovrapposte, non tagliate, dentro i bordi",
+    "numeri della didascalia rintracciabili nelle fonti",
+    "scheda delle fonti più recente dell'ultima giornata"
+  ],
+  "impronta_approvata": "2129d16d1752e346",
+  "approvata_il": null,
+  "sha256_jpeg": "c3ba9642f4900748b9aa56120299b0d5462a6acbfc8804dd1073a4d7ab190388",
+  "peso_jpeg_byte": 392439,
+  "esce_il": "2026-12-08T18:30+01:00",
+  "esce_il_utc": "2026-12-08T17:30+00:00",
+  "preparato_il": "2026-12-08T04:45:56"
+}
