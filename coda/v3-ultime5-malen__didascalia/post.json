@@ -1,0 +1,32 @@
+{
+  "id": "v3-ultime5-malen/didascalia.md",
+  "titolo": "Malen, le ultime 5 partite di campionato",
+  "didascalia": "Sei gol e due assist nelle ultime cinque di campionato, e quattro di quei gol li ha fatti in una sera sola a Parma 👀\n\nIn queste cinque partite Malen ha segnato un gol ogni 53 minuti, e in campionato è già a 13. Da fine ottobre l'unica partita in cui non ha lasciato il segno è quella di Bologna. Domani alle 12:30 c'è il derby con la Lazio.\n\nPer noi oggi è l'attaccante più in forma del campionato. Pio Esposito però ne ha fatti sei anche lui nelle ultime cinque, giocando meno: chi mettete davanti? ⬇️\n\nDomani alle 18:30 c'è Indovina chi.\n\n#SerieA #Roma #Malen #derby #calcio #Reels #pallalungaepedalare",
+  "reel": {
+    "file": "reel.mp4",
+    "sha256": "998419d1fd12e9d7b674ed58bb02c1ff07838a0759e9aa2608b8c7c72710c94d",
+    "peso_byte": 746738,
+    "nel_profilo": true,
+    "copertina_ms": 5700
+  },
+  "caratteri": 604,
+  "hashtag": 7,
+  "avvisi": [],
+  "controlli_fatti": [
+    "regole di scrittura della didascalia",
+    "niente domande né verdetti dentro la grafica",
+    "numeri della grafica presenti nella scheda delle fonti",
+    "foto con fonte annotata e maglia della stagione in corso",
+    "immagine salvata aggiornata rispetto a contenuto e foto",
+    "scritte non sovrapposte, non tagliate, dentro i bordi",
+    "numeri della didascalia rintracciabili nelle fonti",
+    "scheda delle fonti più recente dell'ultima giornata"
+  ],
+  "impronta_approvata": "d5c7f41278467053",
+  "approvata_il": null,
+  "sha256_jpeg": "d785be1b17cc6a0adb18ff9550c79bebdfd4e0129ba3f4dc8f1b7b167be5993e",
+  "peso_jpeg_byte": 486525,
+  "esce_il": "2026-12-12T18:30+01:00",
+  "esce_il_utc": "2026-12-12T17:30+00:00",
+  "preparato_il": "2026-12-10T15:00:22"
+}
