@@ -8,7 +8,8 @@ Un post esce solo se TUTTE queste cose sono vere:
     coincide con quella del pacchetto in coda/);
   - l'ora di uscita è passata da meno di FINESTRA_ORE ore (oltre, il post è "scaduto": non esce in ritardo);
   - non esiste già pubblicati/<nome>.json e sulla pagina non c'è già un post con la stessa didascalia
-    (quest'ultimo controllo lo fa pubblica.py).
+    (quest'ultimo controllo lo fa pubblica.py). Se pubblicati/<nome>.json esiste, dall'11/12/2026 lo scrive
+    nella scheda (email ad Alena) e mette l'etichetta "gia-pubblicato", invece di saltarlo in silenzio.
 Prima di dare l'ordine a Instagram mette l'etichetta "in-pubblicazione": se qualcosa si interrompe a
 metà, il post NON viene ritentato da solo. In caso di errore: etichetta "errore" e avviso per email.
 
@@ -57,7 +58,7 @@ FINESTRA_ORE = 6  # GitHub fa 7-8 giri al giorno, non 96: buco più lungo visto 
 ATTESA_MAX = timedelta(hours=5, minutes=20)
 CONTROLLO = timedelta(minutes=10)  # ogni quanto il giro acceso ricontrolla schede, approvazioni e riserve
 PROMEMORIA_ORE = 3
-FERMI = {"in-pubblicazione", "pubblicato", "errore", "scaduto", "saltato"}
+FERMI = {"in-pubblicazione", "pubblicato", "errore", "scaduto", "saltato", "gia-pubblicato"}
 ORARI = ["12:30", "18:30"]  # gli orari fissi di ogni giorno, ora italiana (orari.json li può cambiare)
 FINESTRA_RISERVA = timedelta(hours=3)  # oltre, la riserva non entra più per quell'orario
 COPRONO = {"approvato", "in-pubblicazione", "pubblicato"}  # un post con una di queste etichette occupa il suo orario
@@ -187,7 +188,21 @@ def giro_dei_post(adesso: datetime) -> datetime | None:
         if PROVA != nome.startswith("zz-prova"):
             continue  # in prova solo i pacchetti di prova, nei giri veri mai
         cartella = Path("coda", nome)
-        if not (cartella / "post.json").exists() or Path("pubblicati", f"{nome}.json").exists():
+        if not (cartella / "post.json").exists():
+            continue
+        ricevuta = Path("pubblicati", f"{nome}.json")
+        if ricevuta.exists():
+            # 11/12/2026: il 10/12 la Bundesliga, approvata, era un pacchetto con il nome di uno già uscito il 12/11
+            # ed è stata saltata in silenzio: quella sera non è uscito niente e nessuno l'ha saputo. Ora si avvisa
+            # una volta sola (l'etichetta "gia-pubblicato" è fra i FERMI) e il post resta fermo.
+            uscito = json.loads(ricevuta.read_text(encoding="utf-8"))
+            quando = uscito.get("pubblicato_il", "")[:10]
+            quando = datetime.fromisoformat(quando).strftime("%d/%m/%Y") if quando else "in passato"
+            scrivi(numero, f"@{PROPRIETARIA} questo post NON uscirà: un post con lo stesso nome ({nome}) è già stato "
+                           f"pubblicato il {quando}" + (f" ({uscito['indirizzo']})" if uscito.get("indirizzo") else "") + ". "
+                           "Se è lo stesso post, va lasciato perdere. Se è un post nuovo, il redattore deve rimandarlo "
+                           "in revisione da una cartella con un nome diverso.")
+            metti(numero, "gia-pubblicato")
             continue
         dati = json.loads((cartella / "post.json").read_text(encoding="utf-8"))
         if not dati.get("esce_il_utc"):
