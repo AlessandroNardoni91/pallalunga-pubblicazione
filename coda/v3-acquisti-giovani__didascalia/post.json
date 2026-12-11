@@ -1,0 +1,39 @@
+{
+  "id": "v3-acquisti-giovani/didascalia.md",
+  "titolo": "Gli acquisti più cari dell'estate nati dal 2004, otto giocatori della Serie A",
+  "didascalia": "Cinquanta milioni per un ragazzo nato nel 2004: Moreira è l'acquisto più caro dell'estate fra i giovani 👀\n\nAbbiamo preso i venti acquisti più cari della Serie A di quest'estate e abbiamo tenuto solo i nati dal 2004 in poi. Sono otto su venti.\n\nDietro Moreira c'è Castro, che la Roma ha preso dal Bologna per 36 milioni. Poi Alajbegović, 32 milioni per un classe 2007. La Roma ha speso anche per Mora, un altro 2007, la Fiorentina per Oulai e Viery.\n\nPer noi la scommessa più grossa è quella della Juventus su Alajbegović.\n\nChi di questi otto vale già quello che è costato? ⬇️\n\n#SerieA #calciomercato #Milan #Roma #Juventus #Fiorentina #Reels #pallalungaepedalare",
+  "reel": {
+    "file": "reel.mp4",
+    "sha256": "474b4c65f8c1c941e7a7524ff2021906bf12b09d6e34c316262c70e3bd97ed7f",
+    "peso_byte": 1114568,
+    "nel_profilo": true,
+    "copertina_ms": 5700
+  },
+  "caratteri": 662,
+  "hashtag": 8,
+  "avvisi": [
+    "foto di aleksandar-stankovic: non è annotato da quale club è stata scaricata: guarda a occhio che la maglia sia del inter 2026/27 (per annotarlo: foto_club.py <club> \"Nome\" --rifai)",
+    "grafica: la scritta «Milan · dallo Strasburgo (2 righe)» non ci sta e va a capo da sola: può spostare o disallineare il resto",
+    "grafica: la scritta «Juventus · dal Leverkusen (2 righe)» non ci sta e va a capo da sola: può spostare o disallineare il resto",
+    "grafica: la scritta «Fiorentina · dal Trabzonspor (2 righe)» non ci sta e va a capo da sola: può spostare o disallineare il resto",
+    "grafica: la scritta «Juventus · dal Genoa (2 righe)» non ci sta e va a capo da sola: può spostare o disallineare il resto",
+    "grafica: la scritta «Fiorentina · dal Grêmio (2 righe)» non ci sta e va a capo da sola: può spostare o disallineare il resto"
+  ],
+  "controlli_fatti": [
+    "regole di scrittura della didascalia",
+    "niente domande né verdetti dentro la grafica",
+    "numeri della grafica presenti nella scheda delle fonti",
+    "foto con fonte annotata e maglia della stagione in corso",
+    "immagine salvata aggiornata rispetto a contenuto e foto",
+    "scritte non sovrapposte, non tagliate, dentro i bordi",
+    "numeri della didascalia rintracciabili nelle fonti",
+    "scheda delle fonti più recente dell'ultima giornata"
+  ],
+  "impronta_approvata": "212f9bcc4580e6a4",
+  "approvata_il": null,
+  "sha256_jpeg": "d5eecfb96b94184de3042b6f54d4867ac8f9c0f39d27bc87e394b5df66eb18e2",
+  "peso_jpeg_byte": 582460,
+  "esce_il": "2026-12-14T18:30+01:00",
+  "esce_il_utc": "2026-12-14T17:30+00:00",
+  "preparato_il": "2026-12-11T04:51:06"
+}
