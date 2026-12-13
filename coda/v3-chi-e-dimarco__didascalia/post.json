@@ -1,0 +1,32 @@
+{
+  "id": "v3-chi-e-dimarco/didascalia.md",
+  "titolo": "Indovina chi: un giocatore della Serie A",
+  "didascalia": "Tre indizi, un giocatore della nostra Serie A. Mettete in pausa appena pensate di averlo capito 👀\n\nIl primo indizio viene dalla Svizzera, da una stagione che in pochi si ricordano. Il secondo è un torneo giovanile con la maglia azzurra, giocato da protagonista. Il terzo è una stagione recente da record, che i tifosi conoscono a memoria.\n\nLa risposta arriva alla fine, ma niente trucchi: prima scrivete il nome qui sotto.\n\nA quale indizio l'avete capito, al primo, al secondo o solo al terzo? ⬇️\n\n#SerieA #calcio #IndovinaChi #quiz #Reels #pallalungaepedalare",
+  "reel": {
+    "file": "reel.mp4",
+    "sha256": "cf4b63331ee5d80f028f64ee714735830bcae6e7b12a22f652f8faa4a4e944fc",
+    "peso_byte": 964687,
+    "nel_profilo": true,
+    "copertina_ms": 500
+  },
+  "caratteri": 560,
+  "hashtag": 6,
+  "avvisi": [],
+  "controlli_fatti": [
+    "regole di scrittura della didascalia",
+    "niente domande né verdetti dentro la grafica",
+    "numeri della grafica presenti nella scheda delle fonti",
+    "foto con fonte annotata e maglia della stagione in corso",
+    "immagine salvata aggiornata rispetto a contenuto e foto",
+    "scritte non sovrapposte, non tagliate, dentro i bordi",
+    "numeri della didascalia rintracciabili nelle fonti",
+    "scheda delle fonti più recente dell'ultima giornata"
+  ],
+  "impronta_approvata": "b42c9e497c3ee5f6",
+  "approvata_il": null,
+  "sha256_jpeg": "8eecfb5b3a6c1723075852d441dee53eadf800640c88e37d9613494a1e3feb4a",
+  "peso_jpeg_byte": 235120,
+  "esce_il": "2026-12-20T18:30+01:00",
+  "esce_il_utc": "2026-12-20T17:30+00:00",
+  "preparato_il": "2026-12-13T04:39:21"
+}
