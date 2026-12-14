@@ -1,0 +1,32 @@
+{
+  "id": "v3-specialisti-dribbling/didascalia.md",
+  "titolo": "Gli specialisti del dribbling, dopo le partite di domenica",
+  "didascalia": "Tre dribbling riusciti ogni 90 minuti: in Serie A nessuno salta l'uomo quanto Kvernadze, e gioca nel Frosinone 👀\n\nSoulé ne fa un po' meno, 2,8 ogni 90 minuti, ma gli riescono più spesso: 62 su 100, contro i 59 di Kvernadze. Il più preciso dei dieci però è Messias, con 68 su 100.\n\nPer noi, fuori dalle grandi, Kvernadze è il giocatore più bello da guardare di questa stagione.\n\nDomani alle 18:30 tocca a chi sale e chi scende dopo la 15ª.\n\nVoi nell'uno contro uno all'ultimo minuto a chi date la palla, a Kvernadze o a Soulé? ⬇️\n\n#SerieA #Frosinone #Roma #Kvernadze #Soule #calcio #Reels #pallalungaepedalare",
+  "reel": {
+    "file": "reel.mp4",
+    "sha256": "ea9a3ea13530f4957f04e328e9fbceb8fea3fffd20f22a3e908b5305271b25f2",
+    "peso_byte": 1076929,
+    "nel_profilo": true,
+    "copertina_ms": 5700
+  },
+  "caratteri": 608,
+  "hashtag": 8,
+  "avvisi": [],
+  "controlli_fatti": [
+    "regole di scrittura della didascalia",
+    "niente domande né verdetti dentro la grafica",
+    "numeri della grafica presenti nella scheda delle fonti",
+    "foto con fonte annotata e maglia della stagione in corso",
+    "immagine salvata aggiornata rispetto a contenuto e foto",
+    "scritte non sovrapposte, non tagliate, dentro i bordi",
+    "numeri della didascalia rintracciabili nelle fonti",
+    "scheda delle fonti più recente dell'ultima giornata"
+  ],
+  "impronta_approvata": "bccd9b545eae8319",
+  "approvata_il": null,
+  "sha256_jpeg": "2a601c1311af1b364acea0727f68bc7088e224b1270a9e29b06c3b4ca6da89ff",
+  "peso_jpeg_byte": 586763,
+  "esce_il": "2026-12-14T18:30+01:00",
+  "esce_il_utc": "2026-12-14T17:30+00:00",
+  "preparato_il": "2026-12-14T04:39:44"
+}
