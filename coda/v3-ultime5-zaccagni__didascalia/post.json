@@ -1,0 +1,35 @@
+{
+  "id": "v3-ultime5-zaccagni/didascalia.md",
+  "titolo": "Ultime 5 partite di Zaccagni",
+  "didascalia": "Tre gol e quattro assist nelle ultime cinque di campionato: Zaccagni mette lo zampino in un gol della Lazio ogni 53 minuti, e domenica ha segnato anche nel derby 👀\n\nIn queste cinque partite FotMob gli dà in media 8,3. E se guardi tutta la stagione, in Serie A nessuno ha un voto medio più alto del suo.\n\nPer noi oggi è l'esterno più decisivo del campionato. Chi gli tiene testa è Krstović, a segno nelle ultime tre dell'Atalanta, compreso il 2-2 proprio contro la Lazio.\n\nPer l'ultima mezz'ora di una partita da vincere, chi scegliete fra Zaccagni e Krstović? ⬇️\n\n#SerieA #Lazio #Zaccagni #Atalanta #calcio #Reels #pallalungaepedalare",
+  "reel": {
+    "file": "reel.mp4",
+    "sha256": "5f3868465ed0c06f0c2a6fce877f0ddfd31025e37305a5e57905e2a50c07dc14",
+    "peso_byte": 838705,
+    "nel_profilo": true,
+    "copertina_ms": 5700
+  },
+  "caratteri": 634,
+  "hashtag": 7,
+  "avvisi": [
+    "grafica: la scritta «per gol o assist (2 righe)» non ci sta e va a capo da sola: può spostare o disallineare il resto",
+    "grafica: la scritta «· voto di FotMob (2 righe)» non ci sta e va a capo da sola: può spostare o disallineare il resto"
+  ],
+  "controlli_fatti": [
+    "regole di scrittura della didascalia",
+    "niente domande né verdetti dentro la grafica",
+    "numeri della grafica presenti nella scheda delle fonti",
+    "foto con fonte annotata e maglia della stagione in corso",
+    "immagine salvata aggiornata rispetto a contenuto e foto",
+    "scritte non sovrapposte, non tagliate, dentro i bordi",
+    "numeri della didascalia rintracciabili nelle fonti",
+    "scheda delle fonti più recente dell'ultima giornata"
+  ],
+  "impronta_approvata": "83b1d6a81c560762",
+  "approvata_il": null,
+  "sha256_jpeg": "f3b0b550f418042338434a88a747d0246699d4be68f079b83683822f7968319f",
+  "peso_jpeg_byte": 454562,
+  "esce_il": "2026-12-16T18:30+01:00",
+  "esce_il_utc": "2026-12-16T17:30+00:00",
+  "preparato_il": "2026-12-15T04:44:14"
+}
