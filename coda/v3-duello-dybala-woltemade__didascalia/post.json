@@ -1,0 +1,27 @@
+{
+  "id": "v3-duello-dybala-woltemade/didascalia.md",
+  "titolo": "Duello di vigilia di Roma-Juventus: Dybala o Woltemade",
+  "didascalia": "Domani alle 20:45 c'è Roma-Juventus, e le due squadre arrivano lontane: la Roma è quarta con 33 punti, la Juventus settima con 24 👀\n\nDybala in campionato non ha ancora segnato, eppure la Roma passa da lui: 9 grandi occasioni create, in Serie A solo Barella ne ha di più, e 4 assist in 10 partite.\n\nWoltemade è il contrario. Di occasioni ne crea poche, ma con 4 gol è il capocannoniere della Juventus, una squadra che in 15 giornate ha segnato 24 gol.\n\nUno inventa, l'altro deve buttarla dentro.\n\nSabato sera chi dei due può decidere Roma-Juventus? ⬇️\n\n#SerieA #Roma #Juventus #RomaJuventus #Dybala #Woltemade #calcio #pallalungaepedalare",
+  "caratteri": 637,
+  "hashtag": 8,
+  "avvisi": [
+    "foto di nick-woltemade: non è annotato da quale club è stata scaricata: guarda a occhio che la maglia sia del juventus 2026/27 (per annotarlo: foto_club.py <club> \"Nome\" --rifai)"
+  ],
+  "controlli_fatti": [
+    "regole di scrittura della didascalia",
+    "niente domande né verdetti dentro la grafica",
+    "numeri della grafica presenti nella scheda delle fonti",
+    "foto con fonte annotata e maglia della stagione in corso",
+    "immagine salvata aggiornata rispetto a contenuto e foto",
+    "scritte non sovrapposte, non tagliate, dentro i bordi",
+    "numeri della didascalia rintracciabili nelle fonti",
+    "scheda delle fonti più recente dell'ultima giornata"
+  ],
+  "impronta_approvata": "2b7770eca7c6764a",
+  "approvata_il": null,
+  "sha256_jpeg": "ff8b53189c5b8723827646666840ccb88971b7cacd3907865a7b3f6b70b11d90",
+  "peso_jpeg_byte": 450749,
+  "esce_il": "2026-12-18T18:30+01:00",
+  "esce_il_utc": "2026-12-18T17:30+00:00",
+  "preparato_il": "2026-12-16T04:43:06"
+}
