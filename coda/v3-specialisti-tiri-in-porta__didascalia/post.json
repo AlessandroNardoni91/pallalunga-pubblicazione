@@ -1,0 +1,32 @@
+{
+  "id": "v3-specialisti-tiri-in-porta/didascalia.md",
+  "titolo": "Gli specialisti del tiro in porta, dopo la 15ª giornata",
+  "didascalia": "Due tiri in porta ogni 90 minuti: in Serie A solo il capocannoniere ne fa di più. Krstović la porta la cerca sempre, e con 10 gol è il terzo marcatore del campionato 👀\n\nIl più preciso dei dieci però è Pio Esposito: tira un po' meno, 1,8 volte ogni 90 minuti, ma 53 tiri su 100 finiscono nello specchio. A Krstović ne finiscono 50, a Thuram 38.\n\nPer noi Krstović è l'attaccante più sottovalutato di questa stagione.\n\nDomani alle 18:30 tocca a Indovina chi.\n\nVoi davanti alla porta chi volete, Krstović o Pio Esposito? ⬇️\n\n#SerieA #Atalanta #Inter #Krstovic #PioEsposito #calcio #Reels #pallalungaepedalare",
+  "reel": {
+    "file": "reel.mp4",
+    "sha256": "b1c9be5fbc97d3546f6dfec89c2b6b30de9d2c1a868b5b7f92065821008692df",
+    "peso_byte": 1062529,
+    "nel_profilo": true,
+    "copertina_ms": 5700
+  },
+  "caratteri": 604,
+  "hashtag": 8,
+  "avvisi": [],
+  "controlli_fatti": [
+    "regole di scrittura della didascalia",
+    "niente domande né verdetti dentro la grafica",
+    "numeri della grafica presenti nella scheda delle fonti",
+    "foto con fonte annotata e maglia della stagione in corso",
+    "immagine salvata aggiornata rispetto a contenuto e foto",
+    "scritte non sovrapposte, non tagliate, dentro i bordi",
+    "numeri della didascalia rintracciabili nelle fonti",
+    "scheda delle fonti più recente dell'ultima giornata"
+  ],
+  "impronta_approvata": "9683b3099621434f",
+  "approvata_il": null,
+  "sha256_jpeg": "ed02e4ed93fd5d636ec4bd4325b170db78d7d4ebe76df175d645331f53bf9439",
+  "peso_jpeg_byte": 588410,
+  "esce_il": "2026-12-19T18:30+01:00",
+  "esce_il_utc": "2026-12-19T17:30+00:00",
+  "preparato_il": "2026-12-16T04:46:15"
+}
