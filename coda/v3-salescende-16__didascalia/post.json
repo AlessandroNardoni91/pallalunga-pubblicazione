@@ -1,0 +1,37 @@
+{
+  "id": "v3-salescende-16/didascalia.md",
+  "titolo": "Chi sale e chi scende dopo la 16ª giornata",
+  "didascalia": "Rovella segna due gol a Frosinone e la Lazio ne fa sei: 9,1 in pagella. Dall'altra parte c'è Palmisani, che quei sei gol li prende tutti in casa e chiude con il voto più basso della giornata, 4,0 👀\n\nIl voto più alto però è di Barella, 9,2 con la doppietta nel 5-1 a Lecce. E all'Olimpico la Juventus vince 3-0: 8,5 per Vicario, che non prende gol.\n\nPer noi la notizia è la Lazio: con sei gol a Frosinone si presenta alla sosta di Natale nel modo migliore.\n\nChi manca nella lista, in su o in giù? ⬇️\n\n#SerieA #Lazio #Inter #Juventus #Rovella #calcio #Reels #pallalungaepedalare",
+  "reel": {
+    "file": "reel.mp4",
+    "sha256": "67e09fdb0e759a5586878decfe7fe7d7ca4afe6652ed93effa502f9148f9f6a7",
+    "peso_byte": 1105755,
+    "nel_profilo": true,
+    "copertina_ms": 5700
+  },
+  "caratteri": 576,
+  "hashtag": 8,
+  "avvisi": [
+    "foto di lorenzo-palmisani: origine «agenzia», non è un ritratto ufficiale (club o UEFA): controlla a occhio maglia e stagione",
+    "grafica: la scritta «Doppietta a Frosinone, la Lazio ne segna (2 righe)» non ci sta e va a capo da sola: può spostare o disallineare il resto",
+    "grafica: la scritta «Porta inviolata, la Juventus vince 3-0 a (2 righe)» non ci sta e va a capo da sola: può spostare o disallineare il resto",
+    "grafica: la scritta «Il Lecce ne prende cinque in casa dall'I (2 righe)» non ci sta e va a capo da sola: può spostare o disallineare il resto"
+  ],
+  "controlli_fatti": [
+    "regole di scrittura della didascalia",
+    "niente domande né verdetti dentro la grafica",
+    "numeri della grafica presenti nella scheda delle fonti",
+    "foto con fonte annotata e maglia della stagione in corso",
+    "immagine salvata aggiornata rispetto a contenuto e foto",
+    "scritte non sovrapposte, non tagliate, dentro i bordi",
+    "numeri della didascalia rintracciabili nelle fonti",
+    "scheda delle fonti più recente dell'ultima giornata"
+  ],
+  "impronta_approvata": "ac4de98f6c111650",
+  "approvata_il": null,
+  "sha256_jpeg": "58eade80adf9234b05eb6e5824fd515ca90b02b502c85d053795c39fe34c908c",
+  "peso_jpeg_byte": 558635,
+  "esce_il": "2026-12-21T18:30+01:00",
+  "esce_il_utc": "2026-12-21T17:30+00:00",
+  "preparato_il": "2026-12-21T04:38:25"
+}
