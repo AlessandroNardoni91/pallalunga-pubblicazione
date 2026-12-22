@@ -1,0 +1,34 @@
+{
+  "id": "v3-intercetti/didascalia.md",
+  "titolo": "I ladri di palloni: intercetti ogni 90 minuti dopo la 16ª giornata",
+  "didascalia": "Cittadini intercetta 3,60 palloni ogni 90 minuti e in Serie A nessuno gli si avvicina 👀 Il secondo è Monterisi, suo compagno al Frosinone, con 2,25.\n\nContano i passaggi avversari intercettati ogni 90 minuti, dati FotMob dopo la 16ª giornata, solo per chi ha giocato almeno 720 minuti.\n\nTre degli otto giocano nel Frosinone, due nel Monza e due nella Roma. Chi passa tanto tempo a difendere, di palloni ne ruba tanti. Per noi il nome che non ti aspetti è Carlos Augusto, l'unico dell'Inter, ottavo con 2,08.\n\nCittadini o Hermoso: chi vorreste nella vostra difesa? ⬇️\n\n#SerieA #calcio #Frosinone #Roma #Monza #Inter #Reels #pallalungaepedalare",
+  "reel": {
+    "file": "reel.mp4",
+    "sha256": "70113f133ae39117ab214cfe20ba4d430a6e816ecd91c0d0890d9eb69ed9392d",
+    "peso_byte": 1070028,
+    "nel_profilo": true,
+    "copertina_ms": 5700
+  },
+  "caratteri": 641,
+  "hashtag": 8,
+  "avvisi": [
+    "grafica: la scritta «Carlos Augusto (2 righe)» non ci sta e va a capo da sola: può spostare o disallineare il resto"
+  ],
+  "controlli_fatti": [
+    "regole di scrittura della didascalia",
+    "niente domande né verdetti dentro la grafica",
+    "numeri della grafica presenti nella scheda delle fonti",
+    "foto con fonte annotata e maglia della stagione in corso",
+    "immagine salvata aggiornata rispetto a contenuto e foto",
+    "scritte non sovrapposte, non tagliate, dentro i bordi",
+    "numeri della didascalia rintracciabili nelle fonti",
+    "scheda delle fonti più recente dell'ultima giornata"
+  ],
+  "impronta_approvata": "19ba2d97e90361a0",
+  "approvata_il": null,
+  "sha256_jpeg": "976d64fb0e9302a110217f8f7e203c34244c2fa3c13df3ab1f6378d43348c22c",
+  "peso_jpeg_byte": 586328,
+  "esce_il": "2026-12-24T18:30+01:00",
+  "esce_il_utc": "2026-12-24T17:30+00:00",
+  "preparato_il": "2026-12-22T04:43:49"
+}
