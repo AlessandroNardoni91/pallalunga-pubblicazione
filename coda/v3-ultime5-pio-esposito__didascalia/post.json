@@ -1,0 +1,35 @@
+{
+  "id": "v3-ultime5-pio-esposito/didascalia.md",
+  "titolo": "Ultime 5 partite di Pio Esposito",
+  "didascalia": "Sei gol nelle ultime cinque di campionato, uno ogni 51 minuti 👀 Pio Esposito ne ha fatti tre a Bergamo nel 4-4 con l'Atalanta e due a Frosinone giocando appena 34 minuti.\n\nIn queste cinque partite FotMob gli dà in media 8,0. In tutta la stagione è a 9 gol, uno in meno di Thuram.\n\nPer noi oggi è lui l'attaccante più in forma dell'Inter. Ma Thuram non resta a guardare: cinque gol nelle sue ultime cinque, l'ultimo a Lecce, la sera in cui Pio ha segnato e fatto anche un assist.\n\nAlla ripresa dopo la sosta uno dei due parte dalla panchina: chi ci lasciate, Pio Esposito o Thuram? ⬇️\n\n#SerieA #Inter #PioEsposito #Thuram #calcio #Reels #pallalungaepedalare",
+  "reel": {
+    "file": "reel.mp4",
+    "sha256": "dd8552b03efdc77a659d47c0601952b82c20862fa281265254dff646f3402160",
+    "peso_byte": 784032,
+    "nel_profilo": true,
+    "copertina_ms": 5700
+  },
+  "caratteri": 656,
+  "hashtag": 7,
+  "avvisi": [
+    "grafica: la scritta «Pio Esposito (2 righe)» non ci sta e va a capo da sola: può spostare o disallineare il resto",
+    "grafica: la scritta «minuti giocati (2 righe)» non ci sta e va a capo da sola: può spostare o disallineare il resto"
+  ],
+  "controlli_fatti": [
+    "regole di scrittura della didascalia",
+    "niente domande né verdetti dentro la grafica",
+    "numeri della grafica presenti nella scheda delle fonti",
+    "foto con fonte annotata e maglia della stagione in corso",
+    "immagine salvata aggiornata rispetto a contenuto e foto",
+    "scritte non sovrapposte, non tagliate, dentro i bordi",
+    "numeri della didascalia rintracciabili nelle fonti",
+    "scheda delle fonti più recente dell'ultima giornata"
+  ],
+  "impronta_approvata": "98308613c0fb4043",
+  "approvata_il": null,
+  "sha256_jpeg": "84ffe0c7bf8d7f41ae8b06cede90a3354aec0aa2baede79037fba3e7ff04322d",
+  "peso_jpeg_byte": 480016,
+  "esce_il": "2026-12-23T18:30+01:00",
+  "esce_il_utc": "2026-12-23T17:30+00:00",
+  "preparato_il": "2026-12-22T04:39:44"
+}
