@@ -1,0 +1,32 @@
+{
+  "id": "v3-specialisti-assist/didascalia.md",
+  "titolo": "Gli specialisti dell'assist, dopo la 16ª giornata",
+  "didascalia": "Otto assist in 827 minuti: Zalewski ne serve uno ogni 103 minuti, nessuno in Serie A fa meglio 👀\n\nDietro c'è Rabiot con 6 assist, uno ogni 152 minuti. La differenza la fanno gli assist attesi, cioè quanto erano buoni i palloni messi in mezzo: Zalewski è a 2,6, Rabiot a 1,3. Tutti e due hanno avuto compagni bravi a segnare, ma le occasioni le crea di più l'esterno dell'Atalanta.\n\nPer noi oggi Zalewski è il miglior uomo assist del campionato.\n\nVoi a chi chiedete l'ultimo passaggio, Zalewski o Rabiot? ⬇️\n\n#SerieA #Atalanta #Milan #Zalewski #Rabiot #calcio #Reels #pallalungaepedalare",
+  "reel": {
+    "file": "reel.mp4",
+    "sha256": "f3f4eeb86f585f52ddc4c289bfc39bc13fcf3e7c4f6ccdcb22a0bdae5afe576d",
+    "peso_byte": 1097155,
+    "nel_profilo": true,
+    "copertina_ms": 5700
+  },
+  "caratteri": 586,
+  "hashtag": 8,
+  "avvisi": [],
+  "controlli_fatti": [
+    "regole di scrittura della didascalia",
+    "niente domande né verdetti dentro la grafica",
+    "numeri della grafica presenti nella scheda delle fonti",
+    "foto con fonte annotata e maglia della stagione in corso",
+    "immagine salvata aggiornata rispetto a contenuto e foto",
+    "scritte non sovrapposte, non tagliate, dentro i bordi",
+    "numeri della didascalia rintracciabili nelle fonti",
+    "scheda delle fonti più recente dell'ultima giornata"
+  ],
+  "impronta_approvata": "7c37143ded0b3df7",
+  "approvata_il": null,
+  "sha256_jpeg": "c3286359c51e58cad8276bc31b1593b5eb478b8e8a9bdfe1482aa18454f05cf9",
+  "peso_jpeg_byte": 599064,
+  "esce_il": "2026-12-25T18:30+01:00",
+  "esce_il_utc": "2026-12-25T17:30+00:00",
+  "preparato_il": "2026-12-23T04:40:51"
+}
