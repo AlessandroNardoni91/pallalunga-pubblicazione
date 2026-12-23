@@ -1,0 +1,32 @@
+{
+  "id": "v3-chi-e-orsolini/didascalia.md",
+  "titolo": "Indovina chi: un giocatore della Serie A",
+  "didascalia": "Tre indizi, un giocatore della nostra Serie A. Mettete in pausa appena pensate di averlo capito 👀\n\nIl primo indizio viene dalla Serie B, da una stagione in cui, appena ventenne, non ha saltato quasi nulla. Il secondo è un Mondiale giovanile con la maglia azzurra, chiuso davanti a tutti. Il terzo è una sera che una città intera aspettava da mezzo secolo.\n\nLa risposta arriva alla fine, ma niente trucchi: prima scrivete il nome qui sotto.\n\nA quale indizio l'avete capito, al primo, al secondo o solo al terzo? ⬇️\n\n#SerieA #calcio #IndovinaChi #quiz #Reels #pallalungaepedalare",
+  "reel": {
+    "file": "reel.mp4",
+    "sha256": "9f9973903a08b5e00a2e6575e3c308a403da19f03db2f4f041eee34e27f2f362",
+    "peso_byte": 1115600,
+    "nel_profilo": true,
+    "copertina_ms": 500
+  },
+  "caratteri": 577,
+  "hashtag": 6,
+  "avvisi": [],
+  "controlli_fatti": [
+    "regole di scrittura della didascalia",
+    "niente domande né verdetti dentro la grafica",
+    "numeri della grafica presenti nella scheda delle fonti",
+    "foto con fonte annotata e maglia della stagione in corso",
+    "immagine salvata aggiornata rispetto a contenuto e foto",
+    "scritte non sovrapposte, non tagliate, dentro i bordi",
+    "numeri della didascalia rintracciabili nelle fonti",
+    "scheda delle fonti più recente dell'ultima giornata"
+  ],
+  "impronta_approvata": "2bdbe7eedba8c183",
+  "approvata_il": null,
+  "sha256_jpeg": "87fc18c697a38f537ea6e35451a29812d77b9b60cc08ddba69372a9cebb2dee7",
+  "peso_jpeg_byte": 234555,
+  "esce_il": "2026-12-27T18:30+01:00",
+  "esce_il_utc": "2026-12-27T17:30+00:00",
+  "preparato_il": "2026-12-23T04:46:20"
+}
