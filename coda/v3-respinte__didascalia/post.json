@@ -1,0 +1,32 @@
+{
+  "id": "v3-respinte/didascalia.md",
+  "titolo": "I muri dell'area: respinte ogni 90 minuti dopo la 16ª giornata",
+  "didascalia": "Ismajli respinge 8,95 palloni ogni 90 minuti ed è il primo della Serie A 👀 Subito dietro ci sono Gaspar con 8,63 e Østigård con 8,61.\n\nContano i palloni allontanati dalla difesa ogni 90 minuti, dati FotMob dopo la 16ª giornata, solo per chi ha giocato almeno 720 minuti.\n\nPer noi il più prezioso è Troilo. È quarto con 7,59, ma è l'unico degli otto che ha giocato tutte e 16 le partite e nessuno in Serie A ne ha respinti di più in totale: 121.\n\nIsmajli o Troilo: chi vorreste davanti alla vostra porta? ⬇️\n\n#SerieA #calcio #Torino #Parma #Lecce #Genoa #Reels #pallalungaepedalare",
+  "reel": {
+    "file": "reel.mp4",
+    "sha256": "8e0b752b0d36cb0bce1f1b24987845a1c6c12ed185a5d8370f4d0c0bb4ee78c8",
+    "peso_byte": 1083924,
+    "nel_profilo": true,
+    "copertina_ms": 5700
+  },
+  "caratteri": 580,
+  "hashtag": 8,
+  "avvisi": [],
+  "controlli_fatti": [
+    "regole di scrittura della didascalia",
+    "niente domande né verdetti dentro la grafica",
+    "numeri della grafica presenti nella scheda delle fonti",
+    "foto con fonte annotata e maglia della stagione in corso",
+    "immagine salvata aggiornata rispetto a contenuto e foto",
+    "scritte non sovrapposte, non tagliate, dentro i bordi",
+    "numeri della didascalia rintracciabili nelle fonti",
+    "scheda delle fonti più recente dell'ultima giornata"
+  ],
+  "impronta_approvata": "f0b8679c0dff33fd",
+  "approvata_il": null,
+  "sha256_jpeg": "5784bf0462ad78a52c7c451621d3bc027f3e23be323b07f3acc246a85b293815",
+  "peso_jpeg_byte": 587385,
+  "esce_il": "2026-12-26T18:30+01:00",
+  "esce_il_utc": "2026-12-26T17:30+00:00",
+  "preparato_il": "2026-12-24T04:41:11"
+}
