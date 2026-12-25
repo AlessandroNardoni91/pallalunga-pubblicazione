@@ -1,0 +1,34 @@
+{
+  "id": "v3-specialisti-grandi-occasioni/didascalia.md",
+  "titolo": "Gli specialisti delle grandi occasioni, dopo la 16ª giornata",
+  "didascalia": "Nessuno in Serie A ha creato più grandi occasioni di Barella: dieci, come Zaccagni. Solo che ai compagni di Barella ne sono entrate tre 👀\n\nUna grande occasione è un pallone che mette un compagno nella posizione di segnare, di solito davanti al portiere o a pochi metri dalla porta. Zaccagni ne ha create dieci e la Lazio ne ha trasformate sette, l'Inter con Barella si è fermata a tre.\n\nPer noi Barella è il centrocampista che crea di più in Serie A, e quei tre assist raccontano poco di quello che fa.\n\nPer l'ultimo passaggio vi fidate di più di Barella o di Zaccagni? ⬇️\n\n#SerieA #Inter #Lazio #Barella #Zaccagni #calcio #Reels #pallalungaepedalare",
+  "reel": {
+    "file": "reel.mp4",
+    "sha256": "5050e2934ea258e4834f7c12632c03a47927904eb7ac00e457351058d8613f1f",
+    "peso_byte": 1016197,
+    "nel_profilo": true,
+    "copertina_ms": 5700
+  },
+  "caratteri": 650,
+  "hashtag": 8,
+  "avvisi": [
+    "grafica: la scritta «Grandi occasioni (2 righe)» non ci sta e va a capo da sola: può spostare o disallineare il resto"
+  ],
+  "controlli_fatti": [
+    "regole di scrittura della didascalia",
+    "niente domande né verdetti dentro la grafica",
+    "numeri della grafica presenti nella scheda delle fonti",
+    "foto con fonte annotata e maglia della stagione in corso",
+    "immagine salvata aggiornata rispetto a contenuto e foto",
+    "scritte non sovrapposte, non tagliate, dentro i bordi",
+    "numeri della didascalia rintracciabili nelle fonti",
+    "scheda delle fonti più recente dell'ultima giornata"
+  ],
+  "impronta_approvata": "6ec4815e5da8f334",
+  "approvata_il": null,
+  "sha256_jpeg": "05353f2af451717c2565e2d0967a0bf698ef1b3e558230dd83d0883e7cc76995",
+  "peso_jpeg_byte": 569483,
+  "esce_il": "2026-12-29T18:30+01:00",
+  "esce_il_utc": "2026-12-29T17:30+00:00",
+  "preparato_il": "2026-12-25T04:43:01"
+}
