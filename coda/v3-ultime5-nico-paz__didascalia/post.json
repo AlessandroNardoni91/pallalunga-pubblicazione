@@ -1,0 +1,35 @@
+{
+  "id": "v3-ultime5-nico-paz/didascalia.md",
+  "titolo": "Ultime 5 partite di Nico Paz",
+  "didascalia": "Quattro fra gol e assist nelle ultime cinque di campionato, uno ogni 98 minuti 👀 Nico Paz ha segnato e fatto un assist nel 3-0 alla Juventus, poi ha firmato l'1-1 del Como a San Siro contro il Milan. Tutte e due le volte FotMob lo ha messo migliore in campo.\n\nIn stagione è a 5 gol e 5 assist in 15 partite.\n\nPer noi oggi nessuno in Serie A sposta le partite come lui. Lautaro però è arrivato alla sosta con tre gol nelle ultime cinque, due nel 3-3 col Torino.\n\nAlla ripresa chi vi fa più paura, Nico Paz o Lautaro? ⬇️\n\n#SerieA #Como #NicoPaz #Lautaro #Inter #calcio #Reels #pallalungaepedalare",
+  "reel": {
+    "file": "reel.mp4",
+    "sha256": "0a6d4abf8735226ae92cdc8fc4379ecbdbb31d1782b514cb99a08a9a20f4bc51",
+    "peso_byte": 796663,
+    "nel_profilo": true,
+    "copertina_ms": 5700
+  },
+  "caratteri": 594,
+  "hashtag": 8,
+  "avvisi": [
+    "grafica: la scritta «minuti per gol o assist (2 righe)» non ci sta e va a capo da sola: può spostare o disallineare il resto",
+    "grafica: la scritta «volte migliore in campo (2 righe)» non ci sta e va a capo da sola: può spostare o disallineare il resto"
+  ],
+  "controlli_fatti": [
+    "regole di scrittura della didascalia",
+    "niente domande né verdetti dentro la grafica",
+    "numeri della grafica presenti nella scheda delle fonti",
+    "foto con fonte annotata e maglia della stagione in corso",
+    "immagine salvata aggiornata rispetto a contenuto e foto",
+    "scritte non sovrapposte, non tagliate, dentro i bordi",
+    "numeri della didascalia rintracciabili nelle fonti",
+    "scheda delle fonti più recente dell'ultima giornata"
+  ],
+  "impronta_approvata": "16050baa91548195",
+  "approvata_il": null,
+  "sha256_jpeg": "9005e90a89cb4ce787df7eef41fefb706a5f8b459ee7acb30aab6676f2885370",
+  "peso_jpeg_byte": 493322,
+  "esce_il": "2026-12-30T18:30+01:00",
+  "esce_il_utc": "2026-12-30T17:30+00:00",
+  "preparato_il": "2026-12-26T04:40:31"
+}
