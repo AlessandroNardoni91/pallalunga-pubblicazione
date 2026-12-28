@@ -1,0 +1,32 @@
+{
+  "id": "v3-chi-e-di-lorenzo/didascalia.md",
+  "titolo": "Indovina chi: un giocatore della Serie A",
+  "didascalia": "Tre indizi, un giocatore della nostra Serie A. Mettete in pausa appena pensate di averlo capito 👀\n\nIl primo indizio è l'età in cui ha visto la Serie A per la prima volta, dopo una lunga gavetta nelle serie minori. Il secondo è un'estate azzurra che nessun tifoso italiano ha dimenticato. Il terzo è una fascia al braccio nelle due stagioni più belle della sua squadra.\n\nLa risposta arriva alla fine, ma niente trucchi: prima scrivete il nome qui sotto.\n\nA quale indizio l'avete capito, al primo, al secondo o solo al terzo? ⬇️\n\n#SerieA #calcio #IndovinaChi #quiz #Reels #pallalungaepedalare",
+  "reel": {
+    "file": "reel.mp4",
+    "sha256": "48225500970d693e8c9b5d406b5d82f55b70dea3715b59752ef6d7f7b3cc3f2a",
+    "peso_byte": 1160239,
+    "nel_profilo": true,
+    "copertina_ms": 500
+  },
+  "caratteri": 590,
+  "hashtag": 6,
+  "avvisi": [],
+  "controlli_fatti": [
+    "regole di scrittura della didascalia",
+    "niente domande né verdetti dentro la grafica",
+    "numeri della grafica presenti nella scheda delle fonti",
+    "foto con fonte annotata e maglia della stagione in corso",
+    "immagine salvata aggiornata rispetto a contenuto e foto",
+    "scritte non sovrapposte, non tagliate, dentro i bordi",
+    "numeri della didascalia rintracciabili nelle fonti",
+    "scheda delle fonti più recente dell'ultima giornata"
+  ],
+  "impronta_approvata": "96083babda885c27",
+  "approvata_il": null,
+  "sha256_jpeg": "d6c384160351e504366837d25de384f5aff63bf4a9375613dc8ac13062b34930",
+  "peso_jpeg_byte": 235688,
+  "esce_il": "2027-01-03T18:30+01:00",
+  "esce_il_utc": "2027-01-03T17:30+00:00",
+  "preparato_il": "2026-12-28T04:39:11"
+}
